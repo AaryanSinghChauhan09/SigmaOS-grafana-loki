@@ -1,0 +1,11 @@
+[package]
+name = "sigmaos-grafana-loki"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SigmaOS component: SigmaOS-grafana-loki"
+[[bin]]
+name = "sigmaos-grafana-loki"
+path = "src/main.rs"
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
