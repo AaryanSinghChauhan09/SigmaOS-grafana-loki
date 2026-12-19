@@ -1,6 +1,6 @@
 ---
 name: sigmaos-grafana-loki-maintenance
-description: Maintain SigmaOS-grafana-loki (sigmaos): Grafana Loki log aggregation service manager.
+description: "Maintain SigmaOS-grafana-loki (sigmaos): Grafana Loki log aggregation service manager."
 ---
 
 # SigmaOS-grafana-loki Maintenance & Parity Skill
