@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  loki_service
+- Provides:  `loki_service`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
