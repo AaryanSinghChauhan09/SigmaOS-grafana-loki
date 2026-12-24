@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-grafana-loki (sigmaos, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-grafana-loki (sigmaos, Shell).
 ---
 
 # SigmaOS-grafana-loki — Debian & Linux Mint Parity Skill
